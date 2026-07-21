@@ -1,0 +1,4 @@
+index_backup_*.html
+
+# アイコンの作業用原本（公開用の app-icon-1024.png / icon-*.png / favicon.ico / apple-touch-icon.png のみ公開）
+pipe-cut-pro-icon-1024.png
